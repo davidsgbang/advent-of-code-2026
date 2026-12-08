@@ -32,7 +32,9 @@ erl_crash.dump
 .elixir_ls/
 
 # Input folder
-input/
+**/input/
 
 # vscode ignore
 .vscode/
+
+**/.DS_Store
